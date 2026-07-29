@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="Style.Css">
+  </head>
+  <body>
+    <div id="hero">
+    <h1 id="title">My portfolio</h1>
+    </div>
+    <h2>About Me </h2>
+    <p id="mam">My name is <span id="tall">Merna</span>.
+   I am a student learning HTML.</p>
+    <button onclick="showMessage()">Know about me more</button>
+  <a href="https://www.facebook.com">Visit my facebook</a>
+    <form onsubmit="submitForm(event)">
+    <label for="name">your name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+    <label for="email">your email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+    <label for="age">your age</label>
+    <input type="number" id="age" placeholder="Enter your age">
+    <button type="submit">submit</button>
+      </form>
+      <button onclick="changeText()">Click to change text(h1)</button>
+      <button onclick="changeColor()">Click to Change color(h1)</button>
+      <button onclick="hideText()">click to  hide text(p)</button>
+     <button onclick="showText()">clickto show text(p)</button>
+     <button onclick="showName()">click to Show My Name</button>
+     <button onclick="showName()">click to show my name</button>
+     <button onclick="checkAge()">Check Age</button>
+      <script src="script.js"></script>
+    </body>
+    </html>
